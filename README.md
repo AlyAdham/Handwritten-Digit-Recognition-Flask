@@ -1,42 +1,23 @@
-# 🔢 Digit Recognition with CNN
+# Handwritten digit recognition
 
-This project uses a Convolutional Neural Network (CNN) to recognize handwritten digits from the MNIST dataset.
+A Flask app where you draw a digit and a PyTorch CNN predicts what it is.
 
----
+This builds on Prajwal Shegaonkar's [Handwritten Digit Recognition Flask app](https://github.com/Prajwal10031999/Handwritten-Digit-Recognition-CNN-Flask-App-), which provided the original model and web page.
 
-## 📌 Project Overview
+## What I added
 
-- Built a CNN using **TensorFlow** and **Keras**
-- Trained on the **MNIST** dataset of 28x28 grayscale images (0–9 digits)
-- Achieved high accuracy in classifying digits
-- Visualized predictions and confusion matrix for model evaluation
+- A page showing what the network's layers respond to (`/cnn_mlp_viz`)
+- A page with the confusion matrix and per-digit scores (`/metrics`)
 
----
+## Results
 
-## 🧠 Key Features
+99% accuracy on 12,000 held-out images. The most common mistake is reading a 9 as a 4. Full results are in `checkpoint/performance_metrics.txt`.
 
-- 🧩 End-to-end digit classification pipeline
-- 📉 Training and validation with accuracy/loss plots
-- 🧪 Model evaluation using test set + confusion matrix
-- 🖼️ Visualization of model predictions on random test samples
+## Run it
 
----
+```bash
+pip install -r requirements.txt
+python app.py
+```
 
-## 🔧 Technologies Used
-
-- Python
-- TensorFlow / Keras
-- Matplotlib
-- NumPy
-- Scikit-learn
-
----
-
-## 🗂️ Folder Structure
-
-digit-recognition-cnn/
-├── model/ # Saved trained model (HDF5 format)
-├── notebooks/ # Jupyter notebooks for training and testing
-├── images/ # Output plots and visualizations
-├── main.py # Main training script (optional)
-├── README.md # Project documentation
+Then open http://127.0.0.1:5000.

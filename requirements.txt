@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+flask
+gunicorn
+matplotlib
+pillow
+pandas
+seaborn
+scikit-learn
